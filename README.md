@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 
 # Projeto Pizzaria — Sistema de Gestão (TypeScript + PostgreSQL)
@@ -768,3 +769,6 @@ Usuarios (1) ──────── (N) Enderecos
 ![DER da Pizzaria](Docs/DerPizzaria.png)
 
 
+=======
+# Projeto-Pizzaria
+>>>>>>> 2485c15139f7dae98ea88d87ca3733a04477d569
